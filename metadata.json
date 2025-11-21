@@ -1,0 +1,5 @@
+{
+  "name": "GlassWall - Wallpaper App",
+  "description": "A minimalist WeChat mini-program style wallpaper application featuring a high-quality Gaussian blur (glassmorphism) UI design.",
+  "requestFramePermissions": []
+}
